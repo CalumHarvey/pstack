@@ -1,0 +1,17 @@
+{
+  "name": "pstack-dev",
+  "description": "Local marketplace that installs pstack into Claude Code from this clone",
+  "owner": {
+    "name": "CalumHarvey"
+  },
+  "plugins": [
+    {
+      "name": "pstack",
+      "description": "Rigorous agent workflows and engineering principles",
+      "source": "./",
+      "author": {
+        "name": "Lauren Tan"
+      }
+    }
+  ]
+}
